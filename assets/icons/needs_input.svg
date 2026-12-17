@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg-input" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E183A"/>
+      <stop offset="100%" stop-color="#0D0A1C"/>
+    </linearGradient>
+    <radialGradient id="glow-input" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke-input" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-input)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glow-input)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#A78BFA" stroke-opacity="0.30" stroke-width="1.5"/>
+  <path d="M18 27C18 21.477 22.477 17 28 17H36C41.523 17 46 21.477 46 27V31C46 36.523 41.523 41 36 41H30L22 46.5V40.2C19.55 38.4 18 35.1 18 31V27Z" stroke="url(#stroke-input)" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="26.5" cy="29" r="2.2" fill="#DDD6FE"/>
+  <circle cx="32" cy="29" r="2.2" fill="#C4B5FD"/>
+  <circle cx="37.5" cy="29" r="2.2" fill="#A78BFA"/>
+</svg>

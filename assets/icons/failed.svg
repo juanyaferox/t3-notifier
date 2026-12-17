@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg-failed" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#331118"/>
+      <stop offset="100%" stop-color="#18070B"/>
+    </linearGradient>
+    <radialGradient id="glow-failed" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke-failed" x1="20" y1="20" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-failed)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glow-failed)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#FB7185" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="17" stroke="#FB7185" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M24 24L40 40M40 24L24 40" stroke="url(#stroke-failed)" stroke-width="4" stroke-linecap="round"/>
+</svg>

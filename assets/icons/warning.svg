@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg-warning" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#33220D"/>
+      <stop offset="100%" stop-color="#170F05"/>
+    </linearGradient>
+    <radialGradient id="glow-warning" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke-warning" x1="32" y1="15" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-warning)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glow-warning)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M29.4 18.4C30.55 16.4 33.45 16.4 34.6 18.4L47.3 40.5C48.45 42.5 47 45 44.7 45H19.3C17 45 15.55 42.5 16.7 40.5L29.4 18.4Z" stroke="url(#stroke-warning)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 26.5V34" stroke="#FDE68A" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="39.2" r="2" fill="#FBBF24"/>
+</svg>
